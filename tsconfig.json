@@ -1,0 +1,41 @@
+{
+	"compilerOptions": {
+		// Output directory
+		"outDir": "./dist",
+		// Root directory of input files
+		"rootDir": "./src",
+		// Treat files as modules even if it doesn't use import/export
+		"moduleDetection": "force",
+		// Target ES version
+		"target": "ES2020",
+		// Module system
+		"module": "CommonJS",
+		// Allow JSON modules to be imported
+		"resolveJsonModule": true,
+		// Allow JS files to be imported from TS and vice versa
+		"allowJs": true,
+		// Use correct ESM import behavior
+		"esModuleInterop": true,
+		// Disallow features that require cross-file awareness
+		"isolatedModules": true,
+		// Generate declaration files
+		"declaration": true,
+		// Generate source maps
+		"sourceMap": true,
+		// Strict type checking
+		"strict": true,
+		// Module resolution strategy
+		"moduleResolution": "node",
+		// Skip type checking of declaration files
+		"skipLibCheck": true,
+		// Ensure consistent casing in file names
+		"forceConsistentCasingInFileNames": true
+	},
+	"include": [
+		"src/**/*"
+	],
+	"exclude": [
+		"node_modules",
+		"dist"
+	]
+}
